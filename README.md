@@ -1,18 +1,23 @@
-# TODO List page
-## features:
--Add a task.
--Delete a task.
--Toggle completed status.
--Save tasks to localStorage.
--Load tasks from localStorage on page refresh.
--Filter:
-All
-Completed
-Pending
--Prevent empty tasks.
--Add task by pressing Enter.
--Generate unique IDs for tasks.
--Render the UI from an array of objects.
--auto deletion after 5 seconds completion.
--auto restarting the timeouts for auto deletion at page reloading.
--intermediate isolation and atomicity
+# TODO List Page
+
+## Features:
+* **Task Management**
+  * Add a task (prevent empty tasks, support pressing Enter)
+  * Delete a task manually
+  * Toggle completed status
+  * Generate unique IDs for tasks
+
+* **State & Persistence**
+  * Render the UI dynamically from an array of objects
+  * Save tasks to `localStorage`
+  * Load tasks from `localStorage` on page refresh
+
+* **Filtering**
+  * All
+  * Completed
+  * Pending
+
+* **Automated & Advanced Features**
+  * Auto-delete tasks 5 seconds after completion
+  * Auto-restart completion timeouts upon page reload
+  * Ensure intermediate isolation and atomicity for asynchronous operations
